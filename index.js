@@ -1,15 +1,11 @@
-const chalk = require('chalk')
+const chalk = require("chalk");
 
 function Piss() {
     console.log(chalk.yellow("Piss"));
 }
 
 function HasPiss(text) {
-    if (text.toLowerCase().includes("piss")) {
-        return true;
-    } else {
-        return false;
-    }
+    return text.toLowerCase().includes("piss");
 }
 
 function ColourPiss(color) {
@@ -48,4 +44,4 @@ function ColourPiss(color) {
     }
 }
 
-module.exports = { Piss, HasPiss, ColourPiss }
+module.exports = { Piss, HasPiss, ColourPiss };
